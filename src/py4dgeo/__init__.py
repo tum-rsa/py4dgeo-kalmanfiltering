@@ -21,7 +21,7 @@ from py4dgeo.segmentation import (
     regular_corepoint_grid,
     temporal_averaging,
 )
-from py4dgeo.m3c2_kalman import (
+from py4dgeo.m3c2_kalman_full import (
     KalmanRegionGrowingAlgorithm,
 )
 from py4dgeo.util import (
